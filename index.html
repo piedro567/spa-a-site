@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vive la España Auténtica</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: url('img/fondo.webp') no-repeat center center fixed;
+      background-size: cover;
+      color: #333;
+    }
+    header {
+      background-color: #FFD700;
+      height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .logo-text {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      position: relative;
+      left: -30px;
+    }
+    .logo-text img {
+      height: 100px;
+    }
+    .logo-text h1 {
+      font-size: 2.5em;
+      margin: 0;
+      color: #000;
+    }
+    section {
+      margin: 20px;
+      padding: 20px;
+      background: rgba(255,255,255,0.9);
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #b8860b;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      margin: 10px 0;
+      font-size: 1.1em;
+    }
+    .contacto {
+      text-align: center;
+      background: rgba(255,255,255,0.95);
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .contacto a {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      color: #fff;
+      font-size: 1.1em;
+    }
+    .btn-whatsapp { background-color: #25D366; }
+    .btn-telefono { background-color: #007BFF; }
+    .btn-email { background-color: #FF5722; }
+    .contacto i { margin-right: 8px; }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: rgba(0,0,0,0.7);
+      color: #fff;
+      font-size: 0.9em;
+    }
+    @media (max-width: 600px) {
+      header { flex-direction: column; height: auto; padding: 20px; }
+      .logo-text { flex-direction: column; left: 0; }
+      .logo-text img { height: 80px; }
+      .logo-text h1 { font-size: 1.8em; }
+      section { margin: 10px; padding: 15px; }
+      .contacto a { display: block; margin: 10px auto; width: 80%; }
+    }
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="logo-text">
+      <img src="img/tr.svg" alt="Logo España">
+      <h1>Vive la España Auténtica</h1>
+    </div>
+  </header>
+
+  <section>
+    <h2>✨ Una oportunidad única</h2>
+    <p>España quiere dar nueva vida a sus pueblos despoblados. Muchos municipios han perdido habitantes con el paso de los años, y ahora buscan personas como tú para devolverles energía, cultura y futuro.</p>
+  </section>
+
+  <section>
+    <h2>🏡 Lo que recibirás</h2>
+    <ul>
+      <li>Casa gratuita para ti y tu familia</li>
+      <li>Transporte incluido para tus desplazamientos</li>
+      <li>Apoyo económico mensual por residir en el pueblo</li>
+      <li>Ayuda extra por cada hijo que tengas</li>
+      <li>Oportunidades laborales y apoyo para emprendedores</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>📜 Condiciones</h2>
+    <p>Como parte del contrato, deberás permanecer en el pueblo durante <strong>5 años</strong> sin mudarte a otro sitio. Al cumplir este plazo, podrás decidir libremente tu futuro.</p>
+  </section>
+
+  <section>
+    <h2>🌍 ¿Por qué elegir estos pueblos?</h2>
+    <ul>
+      <li>Paisajes naturales impresionantes</li>
+      <li>Cultura y tradiciones vivas</li>
+      <li>Comunidad acogedora y solidaria</li>
+      <li>Espacios ideales para familias y nuevos comienzos</li>
+    </ul>
+  </section>
+
+  <!-- Nueva sección con pueblos reales -->
+  <section>
+    <h2>🏘️ Pueblos que buscan habitantes</h2>
+    <ul>
+      <li><strong>Olmeda de la Cuesta (Cuenca):</strong> subasta terrenos desde 100 € para atraer familias y emprendedores.</li>
+      <li><strong>Arenillas (Soria):</strong> ofrece vivienda gratuita y trabajo garantizado a quienes se instalen.</li>
+      <li><strong>Aroche (Huelva):</strong> participa en el programa Holapueblo para recibir nuevos vecinos.</li>
+      <li><strong>Pancrudo (Teruel):</strong> busca repoblarse con proyectos de turismo rural y emprendimiento.</li>
+      <li><strong>Almedina (Ciudad Real):</strong> ofrece oportunidades de vivienda y negocio en el entorno rural.</li>
+    </ul>
+    <p>Estos pueblos representan ejemplos reales de la España rural que abre sus puertas a nuevos habitantes.</p>
+  </section>
+
+  <section>
+    <h2>📑 Papeles y requisitos necesarios</h2>
+    <ul>
+      <li><strong>Pasaporte vigente</strong> o documento de identidad válido</li>
+      <li><strong>Visado o permiso de residencia</strong> en España (para extranjeros)</li>
+      <li><strong>Número de Identificación de Extranjero (NIE)</strong> para trámites administrativos</li>
+      <li><strong>Contrato de vivienda</strong> en el municipio elegido</li>
+      <li><strong>Empadronamiento en el ayuntamiento</strong> durante mínimo 5 años</li>
+      <li><strong>Declaración de la renta (IRPF)</strong> con el nuevo domicilio fiscal</li>
+      <li><strong>Solicitar ayudas económicas</strong> en oficinas autonómicas o municipales</li>
+      <li><strong>Ayuda extra por hijos</strong> para familias con menores</li>
+    </ul>
+    <p>⚠️ Es importante mantener la residencia de forma continua y cumplir con las obligaciones fiscales y administrativas para conservar los beneficios.</p>
+  </section>
+
+  <section class="contacto">
+    <h2>📞 Contáctanos</h2>
+    <p>¿Listo para dar el paso? Escríbenos hoy mismo:</p>
+    <a href="https://wa.me/53109790" class="btn-whatsapp"><i class="fab fa-whatsapp"></i> 53109790</a>
+    <a href="tel:53109790" class="btn-telefono"><i class="fas fa-phone"></i> Llamar</a>
+    <a href="mailto:oportunidadespueblos@contacto.com" class="btn-email"><i class="fas fa-envelope"></i> Correo</a>
+  </section>
+
+  <footer>
+    ✨ Únete al renacer de España – Tu presencia hace la diferencia
+  </footer>
+</body>
+</html>
